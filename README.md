@@ -5,6 +5,8 @@ Paklis — a falling-blocks puzzle game — as a standalone Xous app repository.
 Consumed by [`xous-distro-pakl`](../xous-distro-pakl), which vendors it into a
 xous-core checkout as `apps/paklis/`.
 
+![Paklis running on a Precursor: the blocks playfield, with lines and score above and the F-key legend below](./assets/paklis.png)
+
 ## Building
 
 ```sh
